@@ -8,7 +8,7 @@
 
 Name:           %(echo %real_name | tr '_' '-')
 Epoch:          1
-Version:        13.4.49
+Version:        13.5.25
 Release:        1%{?dist}
 Summary:        NVIDIA Tools Extension (NVTX) library
 License:        CUDA Toolkit
@@ -66,10 +66,15 @@ sed -i \
 
 %files devel
 %{_includedir}/nvtx3/
+%{_includedir}/nvtxw3/
 %{_libdir}/libnvtx3interop.so
 %{_libdir}/pkgconfig/nvToolsExt.pc
 
 %changelog
+* Sat Nov 28 2026 Simone Caronni <negativo17@gmail.com> - 1:13.5.25-1
+- Update to 13.5.25.
+- Add NVTXW3 headers.
+
 * Tue Sep 29 2026 Simone Caronni <negativo17@gmail.com> - 1:13.4.49-1
 - Update to 13.4.49.
 
